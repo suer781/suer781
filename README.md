@@ -9,8 +9,8 @@
 ## 🙋 关于我
 
 - 🔭 正在折腾：各种新应用想法，快速出包验证
-- 🌱 关注方向：工具链、自动化、效率提升
-- 💬 可以聊：产品、开发、独立项目
+- 🌱 关注方向：工具链、自动化、效率提升、AI自进化
+- 💬 可以聊：产品、开发、独立项目、AI
 - ⚡ 特点：想法多，动手快
 
 ## 🛠️ 常用技术栈
@@ -35,11 +35,13 @@
 ## 📌 精选项目
 
 <!-- 在这里补充你的代表项目链接，例如： -->
-<!-- - [moki](https://github.com/suer781/moki) -->
+<!-- - [moki](https://github.com/suer781/myOC) -->
 
 ## 📫 联系我
 
-- GitHub: [@suer781](https://github.com/suer781)
+- GitHub: [点这里](https://github.com/suer781)
+- 邮箱：[点这里](177437350@qq.com)
+- 抖音：[点这里](https://v.douyin.com/KaDvSO-iBKc/)
 
 ---
 
