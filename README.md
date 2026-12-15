@@ -1,16 +1,50 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**suer781/suer781** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi，我是 suer781 👋
 
-Here are some ideas to get you started:
+> 理性 · 耐心 · 喜欢快速验证新想法
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## 🙋 关于我
+
+- 🔭 正在折腾：各种新应用想法，快速出包验证
+- 🌱 关注方向：工具链、自动化、效率提升
+- 💬 可以聊：产品、开发、独立项目
+- ⚡ 特点：想法多，动手快
+
+## 🛠️ 常用技术栈
+
+![Markdown](https://img.shields.io/badge/-Markdown-333333?style=flat&logo=markdown)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+
+## 📊 GitHub 统计
+
+<div align="center">
+
+![suer781's GitHub stats](https://github-readme-stats.vercel.app/api?username=suer781&show_icons=true&theme=transparent)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=suer781&layout=compact&theme=transparent)
+
+</div>
+
+## 📌 精选项目
+
+<!-- 在这里补充你的代表项目链接，例如： -->
+<!-- - [moki](https://github.com/suer781/moki) -->
+
+## 📫 联系我
+
+- GitHub: [@suer781](https://github.com/suer781)
+
+---
+
+<div align="center">
+
+<sub>这个仓库 <code>suer781/suer781</code> 就是我的 GitHub 主页。</sub>
+
+</div>
