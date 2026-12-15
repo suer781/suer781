@@ -39,8 +39,8 @@
 
 ## 📫 联系我
 
-- GitHub: [点这里](https://github.com/suer781)
-- 邮箱：[点这里](177437350@qq.com)
+- GitHub: [点这里，虽说没什么用，但是依旧是suer781](https://github.com/suer781)
+- 邮箱：177437350@qq.com
 - 抖音：[点这里](https://v.douyin.com/KaDvSO-iBKc/)
 
 ---
